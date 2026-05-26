@@ -1,0 +1,36 @@
+# Dependências Python para o backend do Sistema de Controle de Estoque IoT
+
+# Framework web
+Flask==2.3.3
+Flask-CORS==4.0.0
+
+# Validação de dados
+pydantic==2.4.2
+
+# Banco de dados (SQLite é nativo, mas incluímos para compatibilidade)
+# sqlite3 - já incluído no Python padrão
+
+# Para desenvolvimento e testes
+pytest==7.4.2
+pytest-flask==1.2.0
+
+# Para monitoramento e logging
+gunicorn==21.2.0
+
+# Para manipulação de datas e horas
+python-dateutil==2.8.2
+
+# Para processamento de dados (opcional, para análises futuras)
+pandas==2.1.1
+numpy==1.25.2
+
+# Para gráficos e visualizações (opcional)
+matplotlib==3.7.2
+plotly==5.17.0
+
+# Para notificações (opcional)
+smtplib - já incluído no Python padrão
+requests==2.31.0
+
+# Para configuração
+python-dotenv==1.0.0

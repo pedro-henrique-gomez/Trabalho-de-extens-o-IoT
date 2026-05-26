@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.controleestoque.peso" version="1.0.0" xmlns="http://www.w3.org/ns/widgets">
+    <name>Monitor de Peso IoT</name>
+    <description>Aplicativo para monitoramento de peso em tempo real via IoT</description>
+    <author email="controle@estoque.com" href="http://localhost:5000">
+        Controle de Estoque IoT
+    </author>
+    <content src="http://localhost:5000/mobile" />
+    <access origin="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="android-minSdkVersion" value="22" />
+    <preference name="android-targetSdkVersion" value="33" />
+    <preference name="SplashScreen" value="screen" />
+    <preference name="SplashScreenDelay" value="3000" />
+    <preference name="StatusBarOverlaysWebView" value="true" />
+    <preference name="StatusBarBackgroundColor" value="#667eea" />
+    <preference name="StatusBarStyle" value="lightcontent" />
+    <platform name="android">
+        <icon density="ldpi" src="icons/android/ldpi.png" />
+        <icon density="mdpi" src="icons/android/mdpi.png" />
+        <icon density="hdpi" src="icons/android/hdpi.png" />
+        <icon density="xhdpi" src="icons/android/xhdpi.png" />
+        <icon density="xxhdpi" src="icons/android/xxhdpi.png" />
+        <icon density="xxxhdpi" src="icons/android/xxxhdpi.png" />
+        <splash density="land-ldpi" src="splash/android/land-ldpi.png" />
+        <splash density="land-mdpi" src="splash/android/land-mdpi.png" />
+        <splash density="land-hdpi" src="splash/android/land-hdpi.png" />
+        <splash density="land-xhdpi" src="splash/android/land-xhdpi.png" />
+        <splash density="land-xxhdpi" src="splash/android/land-xxhdpi.png" />
+        <splash density="land-xxxhdpi" src="splash/android/land-xxxhdpi.png" />
+        <splash density="port-ldpi" src="splash/android/port-ldpi.png" />
+        <splash density="port-mdpi" src="splash/android/port-mdpi.png" />
+        <splash density="port-hdpi" src="splash/android/port-hdpi.png" />
+        <splash density="port-xhdpi" src="splash/android/port-xhdpi.png" />
+        <splash density="port-xxhdpi" src="splash/android/port-xxhdpi.png" />
+        <splash density="port-xxxhdpi" src="splash/android/port-xxxhdpi.png" />
+    </platform>
+    <platform name="ios">
+        <icon height="57" platform="ios" src="icons/ios/icon.png" width="57" />
+        <icon height="114" platform="ios" src="icons/ios/icon@2x.png" width="114" />
+        <icon height="40" platform="ios" src="icons/ios/icon-40.png" width="40" />
+        <icon height="80" platform="ios" src="icons/ios/icon-40@2x.png" width="80" />
+        <icon height="50" platform="ios" src="icons/ios/icon-50.png" width="50" />
+        <icon height="100" platform="ios" src="icons/ios/icon-50@2x.png" width="100" />
+        <icon height="60" platform="ios" src="icons/ios/icon-60.png" width="60" />
+        <icon height="120" platform="ios" src="icons/ios/icon-60@2x.png" width="120" />
+        <icon height="72" platform="ios" src="icons/ios/icon-72.png" width="72" />
+        <icon height="144" platform="ios" src="icons/ios/icon-72@2x.png" width="144" />
+        <icon height="76" platform="ios" src="icons/ios/icon-76.png" width="76" />
+        <icon height="152" platform="ios" src="icons/ios/icon-76@2x.png" width="152" />
+        <icon height="167" platform="ios" src="icons/ios/icon-83.5@2x.png" width="167" />
+        <icon height="29" platform="ios" src="icons/ios/icon-small.png" width="29" />
+        <icon height="58" platform="ios" src="icons/ios/icon-small@2x.png" width="58" />
+        <icon height="87" platform="ios" src="icons/ios/icon-small@3x.png" width="87" />
+        <icon height="1024" platform="ios" src="icons/ios/icon-1024.png" width="1024" />
+    </platform>
+</widget>
