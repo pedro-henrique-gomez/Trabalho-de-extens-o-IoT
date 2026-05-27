@@ -1,10 +1,10 @@
-# Sistema de Controle de Estoque IoT para Banca de Jornal
+# Sistema de Controle de Estoque IoT para Banca de Ponto
 
 ## Descrição do Projeto
 
 Este projeto desenvolve um sistema completo baseado em Internet das Coisas (IoT) para monitoramento automatizado de estoque em uma banca de jornal localizada em Niterói (RJ). O sistema utiliza sensores de peso posicionados sob as pilhas de produtos para calcular automaticamente a quantidade de itens em estoque através da lógica: **peso_total ÷ peso_por_unidade = número_de_unidades**.
 
-## 🎯 Objetivos Principais
+## Objetivos Principais
 
 - **Monitoramento Automático**: Detectar quantidade de produtos baseado no peso da pilha
 - **Alertas Inteligentes**: Notificar quando estoque está baixo ou crítico
@@ -12,7 +12,7 @@ Este projeto desenvolve um sistema completo baseado em Internet das Coisas (IoT)
 - **Histórico Completo**: Registro de variações de estoque para análise
 - **Calibração Simples**: Sistema fácil de calibrar para diferentes produtos
 
-## 🛠️ Componentes Utilizados
+##  Componentes Utilizados
 
 ### Hardware
 - **ESP32 WiFi + Bluetooth**: Microcontrolador principal para processamento e comunicação
@@ -31,7 +31,7 @@ Este projeto desenvolve um sistema completo baseado em Internet das Coisas (IoT)
 - **Chart.js**: Visualização de dados
 - **Blynk IoT**: Plataforma de monitoramento mobile
 
-## 📁 Estrutura do Projeto
+##  Estrutura do Projeto
 
 ```
 controle-estoque-iot/
@@ -58,7 +58,7 @@ controle-estoque-iot/
 └── README.md                 # Este arquivo
 ```
 
-## ⚡ Funcionalidades Implementadas
+## Funcionalidades Implementadas
 
 ### 1. Sistema de Monitoramento
 - **Leitura Contínua**: Medição de peso a cada 5 segundos
@@ -99,7 +99,7 @@ controle-estoque-iot/
 - **Configuração Remota**: Ajuste de parâmetros via app
 - **Múltiplos Widgets**: Displays, gauges, LEDs e gráficos
 
-## 🔧 Como Funciona
+## Como Funciona
 
 ### Lógica Principal
 O sistema opera com base na seguinte equação:
@@ -120,7 +120,7 @@ número_de_unidades = peso_total_da_pilha ÷ peso_por_unidade
 4. **Servidor** armazena no banco SQLite
 5. **Interface Web** exibe em tempo real
 
-## 📋 Instalação e Configuração
+## Instalação e Configuração
 
 ### Pré-requisitos
 - Python 3.8 ou superior
@@ -195,7 +195,7 @@ Edite o arquivo `wifi_config.json` no ESP32:
 - **Botão** → GPIO 0 (com pull-up)
 - **LED** → GPIO 2 (LED onboard)
 
-## ⚙️ Configuração de Produtos
+## Configuração de Produtos
 
 ### Exemplos de Configuração
 ```python
@@ -213,7 +213,7 @@ products = {
 }
 ```
 
-## 📱 Interface Web
+## Interface Web
 
 ### Dashboard Principal
 - **Cards de Status**: Dispositivos ativos, produtos monitorados, estoque baixo, alertas críticos
@@ -235,7 +235,7 @@ products = {
 - **Tabela Completa**: Todas as leituras com detalhes
 - **Exportação**: Possibilidade de exportar dados
 
-## 🚀 Primeiros Passos
+## Primeiros Passos
 
 ### 1. Montagem do Hardware
 1. Monte o circuito na protoboard seguindo o esquema
@@ -260,7 +260,7 @@ products = {
 3. Interface web atualiza em tempo real
 4. Alertas são gerados automaticamente
 
-## 🛡️ Segurança e Boas Práticas
+## Segurança e Boas Práticas
 
 ### Segurança
 - Senhas WiFi armazenadas criptografadas
@@ -274,7 +274,7 @@ products = {
 - Monitoramento de saúde do sistema
 - Documentação completa
 
-## 🔮 Funcionalidades Futuras
+## Funcionalidades Futuras
 
 - **Múltiplos Dispositivos**: Suporte a várias balanças simultâneas
 - **Machine Learning**: Previsão de demanda baseada em histórico
@@ -282,7 +282,7 @@ products = {
 - **Integração ERP**: Conexão com sistemas de gestão
 - **Relatórios Avançados**: Análises estatísticas detalhadas
 
-## 📞 Suporte e Manutenção
+## Suporte e Manutenção
 
 ### Troubleshooting Comum
 - **Sensor não lê**: Verifique conexões HX711
@@ -296,17 +296,15 @@ products = {
 - Backup semanal do banco de dados
 - Atualização de firmware quando necessário
 
-## 👥 Autores e Contribuição
+## Autores e Contribuição
 
 **Projeto desenvolvido para disciplina de Aplicação de Cloud, IoT e Indústria 4.0**
 
-- **Instituição**: Universidade Federal Fluminense (UFF)
-- **Local de Aplicação**: Banca de jornal - Alameda, Niterói/RJ
-- **Ano**: 2024
+- **Instituição**: Universidade Estácio de Sá - Polo Niterói(UNESA)
+- **Local de Aplicação**: Banca no Ponto,Avenida Ernani do Amaral Peixoto em frente ao numero 207, Niterói/RJ
+- **Ano**: 2026
 
 ### Licença
 Este projeto está licenciado sob a MIT License - sinta-se livre para usar, modificar e distribuir.
 
 ---
-
-**Para dúvidas ou sugestões, entre em contato através dos canais da disciplina.**
